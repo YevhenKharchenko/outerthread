@@ -4,66 +4,63 @@
 }
 
 .gameplay-section-wrapper {
-  padding-top: 96px;
+  padding-top: 64px;
+  padding-bottom: 112px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
+  background-image: url(../img/gameplay/gameplay-bg-mob.png);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: auto;
 
   @include media(desktop) {
-    padding-top: 120px;
+    padding-top: 96px;
+    padding-bottom: 144px;
     max-width: 1440px;
+    background-image: url(../img/gameplay/gameplay-bg-desk.png);
   }
 }
 
 .gameplay-container {
-  padding: 0;
-
   @include media(desktop) {
-  }
-}
-
-.gameplay-title {
-  padding: 0 16px;
-
-  @include media(desktop) {
-    padding: 0 72px;
   }
 }
 
 .gameplay-content-wrapper {
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: 24px;
 
   @include media(desktop) {
-    flex-direction: row;
-    justify-content: end;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
   }
 }
 
 .gameplay-img {
+  margin-left: auto;
+  margin-right: auto;
+
   @include media(desktop) {
-    min-width: 636px;
+    min-width: 526px;
+    margin: 0;
   }
 }
 
-.gameplay-list {
-  background: #088df2;
-  padding: 48px 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
-
+.gameplay-text-wrapper {
   @include media(desktop) {
-    padding: 88px 72px 88px 110px;
-    border-radius: 24px 0 0 24px;
-    width: 100%;
-    max-width: 708px;
+    max-width: 635px;
   }
 }
 
-.gameplay-list-item {
+.gameplay-title {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-text-container {
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -72,34 +69,45 @@
   }
 }
 
-.gameplay-item-number {
-  font-family: 'Lato', sans-serif;
-  font-weight: 700;
-  font-size: 48px;
-  line-height: 1;
-  color: #fff;
-
-  @include media(desktop) {
-  }
-}
-
-.gameplay-item-title {
-  font-family: 'Lato', sans-serif;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1.33333;
-  color: #fff;
-
-  @include media(desktop) {
-  }
-}
-
-.gameplay-item-text {
-  font-family: 'Lato', sans-serif;
+.gameplay-text {
+  font-family: 'Poppins', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #fff;
+  color: #141414;
+
+  @include media(desktop) {
+  }
+}
+
+.gameplay-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 310px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 603px;
+  }
+}
+
+.gameplay-list-item {
+  display: flex;
+  gap: 8px;
+
+  @include media(desktop) {
+  }
+}
+
+.gameplay-item-circle {
+  background: #4316ab;
+  border-radius: 100%;
+  min-width: 8px;
+  width: 8px;
+  height: 8px;
+  margin-top: 8px;
 
   @include media(desktop) {
   }

@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://formpathvector.site/sitemap.xml
+Sitemap: https://outerthread.site/sitemap.xml
