@@ -1,13 +1,13 @@
 .footer {
-  background: #088df2;
+  background: #f6ba3c;
 
   @include media(desktop) {
   }
 }
 
 .footer-bg-wrapper {
-  padding-top: 24px;
-  padding-bottom: 24px;
+  padding-top: 40px;
+  padding-bottom: 40px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -35,25 +35,10 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 20px;
-
-  @include media(desktop) {
-  }
-}
-
-.footer-logo-img {
-  min-width: 70px;
-
-  @include media(desktop) {
-  }
-}
-
-.footer-logo-span {
-  font-family: 'Luckiest Guy', sans-serif;
+  font-family: 'Titan One', sans-serif;
   font-weight: 400;
-  font-size: 24px;
-  line-height: 1.16667;
-  color: #fff;
+  font-size: 20px;
+  color: #141414;
 
   @include media(desktop) {
   }
@@ -64,12 +49,13 @@
   flex-direction: column;
   align-items: center;
   gap: 24px;
-  margin-bottom: 40px;
+  margin-bottom: 32px;
 
   @include media(desktop) {
     flex-direction: row;
     justify-content: space-between;
     width: 100%;
+    margin-bottom: 40px;
   }
 }
 
@@ -92,24 +78,24 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: 'Inter', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #fff;
+  color: #141414;
 
   @include media(desktop) {
   }
 }
 
 .footer-text {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #fff;
+  color: #141414;
 
   @include media(desktop) {
   }
